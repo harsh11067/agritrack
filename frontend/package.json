@@ -1,0 +1,14 @@
+{
+  "name": "agritrack-frontend",
+  "version": "1.0.0",
+  "description": "AgriTrack Supply Chain Management Frontend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["blockchain", "supply-chain", "agriculture"],
+  "author": "AgriTrack",
+  "license": "MIT"
+}
+
